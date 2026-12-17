@@ -1,1 +1,8 @@
-{}
+{
+  "ORCL": {
+    "pending": true,
+    "stop": 105.61,
+    "init_stop": 105.61,
+    "signal_close": 120.08
+  }
+}
