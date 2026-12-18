@@ -1,8 +1,13 @@
 {
   "ORCL": {
-    "pending": true,
     "stop": 105.61,
     "init_stop": 105.61,
-    "signal_close": 120.08
+    "signal_close": 120.08,
+    "entry": 120.459044,
+    "high": 120.459044,
+    "qty": 136,
+    "bars": 0,
+    "half": false,
+    "date": "2026-12-18"
   }
 }
