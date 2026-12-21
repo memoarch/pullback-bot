@@ -4,10 +4,17 @@
     "init_stop": 105.61,
     "signal_close": 120.08,
     "entry": 120.459044,
-    "high": 120.459044,
+    "high": 121.01,
     "qty": 136,
-    "bars": 0,
+    "bars": 1,
     "half": false,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "last_day": "2026-12-21"
+  },
+  "SPY": {
+    "pending": true,
+    "stop": 705.52,
+    "init_stop": 705.52,
+    "signal_close": 731.55
   }
 }

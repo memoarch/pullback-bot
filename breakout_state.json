@@ -4,16 +4,22 @@
     "init_stop": 105.61,
     "signal_close": 120.08,
     "entry": 120.459044,
-    "high": 120.459044,
+    "high": 121.01,
     "qty": 136,
-    "bars": 0,
+    "bars": 1,
     "half": false,
-    "date": "2026-12-18"
+    "date": "2026-12-18",
+    "last_day": "2026-12-21"
   },
   "QQQ": {
-    "pending": true,
     "stop": 642.62,
     "init_stop": 642.62,
-    "signal_close": 677.8
+    "signal_close": 677.8,
+    "entry": 679.77,
+    "high": 679.77,
+    "qty": 28,
+    "bars": 0,
+    "half": false,
+    "date": "2026-12-21"
   }
 }
