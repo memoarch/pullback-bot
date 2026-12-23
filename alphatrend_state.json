@@ -6,20 +6,21 @@
     "entry": 120.459044,
     "high": 121.01,
     "qty": 136,
-    "bars": 2,
+    "bars": 3,
     "half": false,
     "date": "2026-12-18",
-    "last_day": "2026-12-22"
+    "last_day": "2026-12-23"
   },
   "SPY": {
     "stop": 705.52,
     "init_stop": 705.52,
     "signal_close": 731.55,
     "entry": 728.465152,
-    "high": 728.465152,
+    "high": 734.48,
     "qty": 33,
-    "bars": 0,
+    "bars": 1,
     "half": false,
-    "date": "2026-12-22"
+    "date": "2026-12-22",
+    "last_day": "2026-12-23"
   }
 }
