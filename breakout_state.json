@@ -6,21 +6,21 @@
     "entry": 120.459044,
     "high": 121.01,
     "qty": 136,
-    "bars": 3,
+    "bars": 4,
     "half": false,
     "date": "2026-12-18",
-    "last_day": "2026-12-23"
+    "last_day": "2026-12-24"
   },
   "QQQ": {
     "stop": 642.62,
     "init_stop": 642.62,
     "signal_close": 677.8,
     "entry": 679.77,
-    "high": 679.77,
+    "high": 680.77,
     "qty": 28,
-    "bars": 2,
+    "bars": 3,
     "half": false,
     "date": "2026-12-21",
-    "last_day": "2026-12-23"
+    "last_day": "2026-12-24"
   }
 }
